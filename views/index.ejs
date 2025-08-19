@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quotes App</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    form { margin: 10px 0; }
+    input, button { padding: 6px; margin: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Quotes App</h1>
+
+  <!-- Add new quote -->
+  <form action="/add" method="POST">
+    <input type="text" name="quote" placeholder="Write a new quote..." required />
+    <button type="submit">Add Quote</button>
+  </form>
+
+  <!-- Get a random quote (JSON) -->
+  <form action="/checkQuote" method="GET">
+    <button type="submit">Check Random Quote</button>
+  </form>
+
+  <h2>All Quotes</h2>
+  <ul>
+    <% for (let i = 0; i < quotes.length; i++) { %>
+      <li><%= quotes[i] %></li>
+    <% } %>
+  </ul>
+</body>
+</html>
