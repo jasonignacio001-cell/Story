@@ -16,8 +16,8 @@ app.get("/", (req, res) => {
 });
 
 app.post("/add", (req, res) => {
-    const newsQuote = req.body.quote;
-    if (newsQuote) {
+    const newssQuote = req.body.quote;
+    if (newssQuote) {
     quotes.push(newQuote);
     }
     res.redirect("/");
